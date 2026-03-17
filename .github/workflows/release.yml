@@ -17,6 +17,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: release
+  cancel-in-progress: true
+
 jobs:
   check-changes:
     runs-on: ubuntu-latest
@@ -33,20 +37,35 @@ jobs:
         with:
           fetch-depth: 2
 
-      - name: Check if BIOS files changed
+      - name: Check if BIOS files changed and rate limit
         id: check
         run: |
-          if [ "${{ github.event_name }}" = "workflow_run" ]; then
-            # Auto-release: check if bios/ or platforms/ changed in the last commit
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ] || [ "${{ github.event_name }}" = "push" ]; then
+            echo "should_release=true" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "workflow_run" ]; then
             changed=$(git diff --name-only HEAD~1 HEAD | grep -cE '^(bios/|platforms/)' || true)
-            if [ "$changed" -gt 0 ]; then
-              echo "should_release=true" >> "$GITHUB_OUTPUT"
-            else
+            if [ "$changed" -eq 0 ]; then
               echo "should_release=false" >> "$GITHUB_OUTPUT"
+              exit 0
             fi
-          else
+
+            # Rate limit: skip if last release was less than 7 days ago
+            LAST=$(gh release list --repo "${{ github.repository }}" --json createdAt -q '.[0].createdAt' 2>/dev/null || echo "")
+            if [ -n "$LAST" ] && [ "$LAST" != "null" ]; then
+              LAST_TS=$(date -d "$LAST" +%s 2>/dev/null || echo 0)
+              NOW_TS=$(date +%s)
+              DIFF=$(( (NOW_TS - LAST_TS) / 86400 ))
+              if [ "$DIFF" -lt 7 ]; then
+                echo "Skipping: last release was ${DIFF} days ago (< 7)"
+                echo "should_release=false" >> "$GITHUB_OUTPUT"
+                exit 0
+              fi
+            fi
+
             echo "should_release=true" >> "$GITHUB_OUTPUT"
           fi
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Determine version
         id: version
@@ -55,6 +74,15 @@ jobs:
             echo "tag=${{ github.event.inputs.version }}" >> "$GITHUB_OUTPUT"
           elif [ "${{ github.event_name }}" = "push" ]; then
             echo "tag=${{ github.ref_name }}" >> "$GITHUB_OUTPUT"
+          elif [ "${{ github.event_name }}" = "workflow_run" ]; then
+            # Date-based version, with counter for same-day releases
+            DATE=$(date +%Y.%m.%d)
+            EXISTING=$(gh release list --repo "${{ github.repository }}" --json tagName -q ".[].tagName" | grep "^v${DATE}" | wc -l)
+            if [ "$EXISTING" -eq 0 ]; then
+              echo "tag=v${DATE}" >> "$GITHUB_OUTPUT"
+            else
+              echo "tag=v${DATE}.$((EXISTING+1))" >> "$GITHUB_OUTPUT"
+            fi
           else
             # Auto-release: use date-based version
             echo "tag=auto-$(date +%Y%m%d)" >> "$GITHUB_OUTPUT"
@@ -212,3 +240,14 @@ jobs:
           fail_on_unmatched_files: false
           generate_release_notes: true
           make_latest: true
+
+      - name: Cleanup old releases (keep last 3 + large-files)
+        run: |
+          gh release list --repo "${{ github.repository }}" --json tagName,createdAt \
+            --jq 'sort_by(.createdAt) | reverse | .[].tagName' | \
+          grep -v "^large-files$" | tail -n +4 | while read tag; do
+            echo "Deleting old release: $tag"
+            gh release delete "$tag" --repo "${{ github.repository }}" --yes --cleanup-tag
+          done
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
