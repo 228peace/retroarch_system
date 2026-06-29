@@ -2,7 +2,7 @@
 
 Complete, verified collection of BIOS, firmware, and system files for retrogaming emulators - RetroArch, Batocera, Recalbox, Lakka, RetroPie, and more. Every file checked against official checksums from [libretro System.dat](https://github.com/libretro/libretro-database), [batocera-systems](https://github.com/batocera-linux/batocera.linux), and [Recalbox es_bios.xml](https://gitlab.com/recalbox/recalbox).
 
-> **5306** files | **4860.5 MB** | Last updated: 2026-03-17T10:46:34Z
+> **5285** files | **3457.5 MB** | Last updated: 2026-06-29T12:11:48Z
 >
 > PlayStation, PS2, Nintendo DS, Game Boy, GBA, Dreamcast, Saturn, Neo Geo, Mega CD, PC Engine, MSX, Amiga, Atari ST, ZX Spectrum, Arcade (MAME/FBNeo), and 50+ systems.
 
@@ -45,18 +45,18 @@ python scripts/generate_pack.py --all --include-archived --output-dir ~/Download
 
 | Platform | Coverage | Status | Verification | Details |
 |----------|----------|--------|--------------|---------|
-| Batocera | 680/680 (100.0%) | ![Batocera 100%](https://img.shields.io/badge/Batocera-100%25-brightgreen) 🟢 | md5 | 592 verified, 88 untested |
-| Lakka | 398/398 (100.0%) | ![Lakka 100%](https://img.shields.io/badge/Lakka-100%25-brightgreen) 🟢 | existence | 398 present |
+| Batocera | 696/705 (98.7%) | ![Batocera 99%](https://img.shields.io/badge/Batocera-99%25-brightgreen) 🟢 | md5 | 588 verified, 108 untested, 9 missing |
+| Lakka | 516/516 (100.0%) | ![Lakka 100%](https://img.shields.io/badge/Lakka-100%25-brightgreen) 🟢 | existence | 516 present |
 | Recalbox | 346/346 (100.0%) | ![Recalbox 100%](https://img.shields.io/badge/Recalbox-100%25-brightgreen) 🟢 | md5 | 336 verified, 10 untested |
-| RetroArch | 398/398 (100.0%) | ![RetroArch 100%](https://img.shields.io/badge/RetroArch-100%25-brightgreen) 🟢 | existence | 398 present |
-| RetroBat | 319/343 (93.0%) | ![RetroBat 93%](https://img.shields.io/badge/RetroBat-93%25-brightgreen) 🟢 | md5 | 317 verified, 2 untested, 24 missing |
-| RetroPie | 398/398 (100.0%) | ![RetroPie](https://img.shields.io/badge/RetroPie-archived-lightgrey) 📦 | existence | 398 present *(archived - generate manually)* |
+| RetroArch | 516/516 (100.0%) | ![RetroArch 100%](https://img.shields.io/badge/RetroArch-100%25-brightgreen) 🟢 | existence | 516 present |
+| RetroBat | 315/343 (91.8%) | ![RetroBat 92%](https://img.shields.io/badge/RetroBat-92%25-brightgreen) 🟢 | md5 | 313 verified, 2 untested, 28 missing |
+| RetroPie | 516/516 (100.0%) | ![RetroPie](https://img.shields.io/badge/RetroPie-archived-lightgrey) 📦 | existence | 516 present *(archived - generate manually)* |
 
 ## Systems
 
 | System | Files | Size |
 |--------|-------|------|
-| 3DO Company/3DO | 15 | 12.4 MB |
+| 3DO Company/3DO | 13 | 12.4 MB |
 | APF/Imagination Machine | 1 | 6.7 KB |
 | Acorn/Archimedes | 4 | 11.6 MB |
 | Acorn/BBC Micro | 18 | 975.2 KB |
@@ -66,7 +66,7 @@ python scripts/generate_pack.py --all --include-archived --output-dir ~/Download
 | Apple/Apple II | 17 | 1.2 MB |
 | Apple/Macintosh | 17 | 37.9 MB |
 | Apple/Macintosh II | 10 | 50.3 MB |
-| Arcade/Arcade | 123 | 615.9 MB |
+| Arcade/Arcade | 121 | 112.8 MB |
 | Arcade/FBNeo | 31 | 29.6 MB |
 | Arcade/MAME | 1070 | 2151.0 MB |
 | Atari/400-800 | 8 | 100.5 KB |
@@ -128,15 +128,13 @@ python scripts/generate_pack.py --all --include-archived --output-dir ~/Download
 | Nintendo/GameCube | 63 | 12.6 MB |
 | Nintendo/NES | 3 | 1010.1 KB |
 | Nintendo/Nintendo 64DD | 15 | 14.5 MB |
-| Nintendo/Nintendo DS | 12 | 245.5 MB |
+| Nintendo/Nintendo DS | 11 | 5.5 MB |
 | Nintendo/Pokemon Mini | 1 | 4.0 KB |
 | Nintendo/SNES | 18 | 1.3 MB |
 | Nintendo/Satellaview | 3 | 3.0 MB |
 | Nintendo/SuFami Turbo | 1 | 256.0 KB |
 | Nintendo/Super Game Boy | 8 | 1.6 MB |
 | Oric/Oric | 21 | 181.1 KB |
-| Other/Batocera42 | 5 | 262.3 MB |
-| Other/RetroBat | 8 | 19.2 MB |
 | Palm/Palm | 5 | 38.3 MB |
 | Philips/CD-i | 6 | 2.7 MB |
 | Philips/Videopac+ | 3 | 3.0 KB |
@@ -161,9 +159,8 @@ python scripts/generate_pack.py --all --include-archived --output-dir ~/Download
 | Sinclair/ZX Spectrum | 47 | 1.5 MB |
 | Sony/PlayStation | 18 | 9.0 MB |
 | Sony/PlayStation 2 | 84 | 305.9 MB |
-| Sony/PlayStation 3 | 1 | 196.6 MB |
 | Sony/PlayStation Portable | 97 | 14.0 MB |
-| Sony/PlayStation Vita | 3 | 235.9 MB |
+| Sony/PlayStation Vita | 1 | 54.1 MB |
 | Tandy/CoCo | 23 | 317.4 KB |
 | Tandy/MC-10 | 2 | 14.2 KB |
 | Tandy/TRS-80 | 4 | 42.2 KB |
@@ -210,10 +207,6 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `34bf189111295f74d7b7dfc1f304d98b8d36325a`
   - MD5: `f47264dd47fe30f73ab3c010015c155b`
   - CRC32: `c8c8ff89`
-- **[panafz1.bin.fstree](bios/3DO%20Company/3DO/panafz1.bin.fstree)** (13,372 bytes)
-  - SHA1: `87e68cfb3bee80d283d545959962c95564d25eae`
-  - MD5: `702426db1233d4e9db8138115e4aeaf0`
-  - CRC32: `9364a308`
 - **[panafz10-norsa.bin](bios/3DO%20Company/3DO/panafz10-norsa.bin)** (1,048,576 bytes)
   - SHA1: `f05e642322c03694f06a809c0b90fc27ac73c002`
   - MD5: `1477bda80dc33731a65468c1f5bcbee9`
@@ -222,10 +215,6 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `3c912300775d1ad730dc35757e279c274c0acaad`
   - MD5: `51f2f43ae2f3508a14d9f56597e2d3ce`
   - CRC32: `58242cee`
-- **[panafz10.bin.fstree](bios/3DO%20Company/3DO/panafz10.bin.fstree)** (17,459 bytes)
-  - SHA1: `58d31ffb0a78d49300650162f61c3b7d43068f88`
-  - MD5: `3406e2ee075e1c8d1daba5c9c460e0aa`
-  - CRC32: `928e69fa`
 - **[panafz10e-anvil-norsa.bin](bios/3DO%20Company/3DO/panafz10e-anvil-norsa.bin)** (1,048,576 bytes)
   - SHA1: `2765c7b4557cc838b32567d2428d088980295159`
   - MD5: `cf11bbb5a16d7af9875cca9de9a15e09`
@@ -615,10 +604,6 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `de463b0577dfd1027bf7de523ff67a0fff861cdb`
   - MD5: `6c6c0c726cbf15e81785eb7592fdb51c`
   - CRC32: `b28f7112`
-- **[Firmware.19.0.0.zip](bios/Arcade/Arcade/Firmware.19.0.0.zip)** (338,076,508 bytes)
-  - SHA1: `ac4b78d53c7a97da2451ca35498395d8dd1e3024`
-  - MD5: `72d6c73306c7f0b76723f989e7e1bdd1`
-  - CRC32: `77228c84`
 - **[acpsx.zip](bios/Arcade/Arcade/acpsx.zip)** (126,167 bytes)
   - SHA1: `5426d52e17e0ff9195fabbb42f704342e556d08e`
   - MD5: `fcb631bf18a56f2d5b077fa846bab4a6`
@@ -818,6 +803,7 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `c25686d24c7205473741f948f8a9df9906823145`
   - MD5: `c26bf1744cb7f6ffe441f463870321f8`
   - CRC32: `3d54fe55`
+  - Platform names: Lakka: `fdsbios.zip`, RetroArch: `fdsbios.zip`, RetroPie: `fdsbios.zip`
 - **[froggerg.dx2](bios/Arcade/Arcade/emudx/froggerg.dx2)** (1,080,548 bytes)
   - SHA1: `b238485515aa7a3c4a0bedac8699776da454d7ba`
   - MD5: `8bd0f9b8ef1f15180b1aec48bc44de48`
@@ -920,10 +906,6 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `65a2f2cee74c316d5f40b68deda66787609df353`
   - MD5: `d048a9ff941041de45c26474a0da40aa`
   - CRC32: `065d69d0`
-- **[maclc3.zip](bios/Arcade/Arcade/maclc3.zip)** (189,428,461 bytes)
-  - SHA1: `add40c002084e8e25768671877b2aa603aaf5cb1`
-  - MD5: `aff722788800df5b22d5a07cf8e558ee`
-  - CRC32: `81f21918`
 - **[macsbios.zip](bios/Arcade/Arcade/macsbios.zip)** (305,290 bytes)
   - SHA1: `4e0202f8430cb4842184df7b5418e32620156c7b`
   - MD5: `34530e248d96e7171af19155af315378`
@@ -1004,6 +986,7 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `4f28af31ca0defdd73d80edec2fa296908e624dc`
   - MD5: `62d56b126e78f3d82faa4ee8a92c3e82`
   - CRC32: `6fc3e0de`
+  - Platform names: Lakka: `neocdz.zip`, RetroArch: `neocdz.zip`, RetroPie: `neocdz.zip`
 - **[neogeo.zip](bios/Arcade/Arcade/neogeo.zip)** (1,859,335 bytes)
   - SHA1: `deb62b0074b8cae4f162c257662136733cfc76ad`
   - MD5: `00dad01abdbf8ea9e79ad2fe11bdb182`
@@ -1115,6 +1098,7 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `4698414be3369fff17bf6d3111734c6c`
   - CRC32: `eea59503`
   - Also known as: `fbneo/spectrum.zip`, `spectrum.zip`
+  - Platform names: Lakka: `spectrum.zip`, RetroArch: `spectrum.zip`, RetroPie: `spectrum.zip`
 - **[su2000.zip](bios/Arcade/Arcade/su2000.zip)** (90,729 bytes)
   - SHA1: `2e50b96a1d37e9407209e291d5f549233287ac77`
   - MD5: `69d93ad80b3f167d24cd31b72f9d4039`
@@ -6002,7 +5986,7 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `2c66f5911e5b42b8ebe113403548eee7`
   - CRC32: `3aa93ef3`
   - Also known as: `bioscv.rom`, `boot.rom`, `coleco.rom`, `colecovision.rom`
-  - Platform names: Batocera: `adam.zip`, Batocera: `colecovision.rom`, Lakka: `colecovision.rom`, Recalbox: `coleco.rom`, Recalbox: `boot.rom`, RetroArch: `colecovision.rom`, RetroBat: `colecovision.rom`, RetroBat: `coleco.rom`, RetroPie: `colecovision.rom`
+  - Platform names: Batocera: `adam.zip`, Batocera: `colecovision.rom`, Lakka: `colecovision.rom`, Lakka: `bioscv.rom`, Lakka: `coleco.rom`, Recalbox: `coleco.rom`, Recalbox: `boot.rom`, RetroArch: `colecovision.rom`, RetroArch: `bioscv.rom`, RetroArch: `coleco.rom`, RetroBat: `colecovision.rom`, RetroBat: `coleco.rom`, RetroPie: `colecovision.rom`, RetroPie: `bioscv.rom`, RetroPie: `coleco.rom`
 
 ### Commodore/Amiga
 
@@ -6211,7 +6195,7 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `fd91edce7be5e7c2d88e46b76956a8aa`
   - CRC32: `17893a42`
   - Also known as: `d64_2.rom`, `d64rom2.rom`, `d64tano2.rom`
-  - Platform names: Recalbox: `d64rom2.rom`, Recalbox: `d64tano2.rom`, RetroBat: `d64_2.rom`
+  - Platform names: Batocera: `dragon64.zip`, Batocera: `d64_2.rom`, Recalbox: `d64rom2.rom`, Recalbox: `d64tano2.rom`, RetroBat: `d64_2.rom`
 - **[d32.rom](bios/Dragon/Dragon/d32.rom)** (16,384 bytes)
   - SHA1: `f2dab125673e653995a83bf6b793e3390ec7f65a`
   - MD5: `3420b96031078a4ef408cad7bf21a33f`
@@ -6227,7 +6211,7 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `5f0bee59710e55f5880e74890912ed78`
   - CRC32: `60a4634c`
   - Also known as: `d64_1.rom`
-  - Platform names: RetroBat: `d64_1.rom`
+  - Platform names: Batocera: `dragon64.zip`, Batocera: `d64_1.rom`, RetroBat: `d64_1.rom`
 - **[ddos10.rom](bios/Dragon/Dragon/ddos10.rom)** (8,192 bytes)
   - SHA1: `a8918c71d319237c1e3155bb38620acb114a80bc`
   - MD5: `1c965da49b6c5459b8353630aa1482e7`
@@ -6294,10 +6278,14 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `7e9a30e38d7b78981999821640a68a201bb6df01`
   - MD5: `fe4627d1e3a1535874085050733263e7`
   - CRC32: `8ffd5efa`
+  - Also known as: `bk0010.zip`
+  - Platform names: Batocera: `bk0010.zip`
 - **[B11M_EXT.ROM](bios/Elektronika/BK/B11M_EXT.ROM)** (8,192 bytes)
   - SHA1: `f087af69044432a1ef2431a72ac06946e32f2dd3`
   - MD5: `dc52f365d56fa1951f5d35b1101b9e3f`
   - CRC32: `b2e4c33c`
+  - Also known as: `bk0010.zip`
+  - Platform names: Batocera: `bk0010.zip`
 - **[BAS11M_0.ROM](bios/Elektronika/BK/BAS11M_0.ROM)** (16,384 bytes)
   - SHA1: `9d76f3eefd64e032c763fa1ebf9cd3d9bd22317a`
   - MD5: `946f6f23ded03c0e26187f0b3ca75993`
@@ -6306,6 +6294,8 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `34fa37599f2f9eb607390ef2458a3c22d87f09a9`
   - MD5: `1e6637f32aa7d1de03510030cac40bcf`
   - CRC32: `4c68ff59`
+  - Also known as: `bk0010.zip`
+  - Platform names: Batocera: `bk0010.zip`
 - **[BASIC10.ROM](bios/Elektronika/BK/BASIC10.ROM)** (24,576 bytes)
   - SHA1: `af7eae90c398ec12942a408fa5ac2722e331738c`
   - MD5: `3fa774326d75410a065659aea80252f0`
@@ -6322,6 +6312,8 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `4e83a94ae5155bbea14d7331a5a8db82457bd5ae`
   - MD5: `95f8c41c6abf7640e35a6a03cecebd01`
   - CRC32: `26c6e8a0`
+  - Also known as: `bk0010.zip`
+  - Platform names: Batocera: `bk0010.zip`
 
 ### Enterprise/64-128
 
@@ -6333,8 +6325,6 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `03bbb386cf530e804363acdfc1d13e64cf28af2e`
   - MD5: `e972fe42b398c9ff1d93ff014786aec6`
   - CRC32: `55f96251`
-  - Also known as: `basic21.bin`
-  - Platform names: Batocera: `basic21.bin`
 - **[brd.rom](bios/Enterprise/64-128/brd.rom)** (16,384 bytes)
   - SHA1: `f34f0c330b44dbf2548329bea954d5991dec30ca`
   - MD5: `6af0402906944fd134004b85097c8524`
@@ -6373,8 +6363,8 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `55315b20fecb4441a07ee4bc5dc7153f396e0a2e`
   - MD5: `f36f24cbb87745fbd2714e4df881db09`
   - CRC32: `982a3b44`
-  - Also known as: `ep128.zip`, `exos21.bin`
-  - Platform names: Batocera: `exos21.bin`, Batocera: `ep128.zip`
+  - Also known as: `ep128.zip`
+  - Platform names: Batocera: `ep128.zip`
 - **[exos24uk.rom](bios/Enterprise/64-128/exos24uk.rom)** (65,536 bytes)
   - SHA1: `cf12e971623a54bf8c4f891ca3a36d969f205c49`
   - MD5: `55af78f877a21ca45eb2df68a74fcc60`
@@ -6392,6 +6382,7 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `228540b6be83ae2acd7569c8ff0f91d0`
   - CRC32: `d6deedf1`
   - Also known as: `ep128emu/roms/zt19hfnt.rom`, `zt19hfnt.rom`
+  - Platform names: Batocera: `zt19hfnt.rom`, Lakka: `zt19hfnt.rom`, RetroArch: `zt19hfnt.rom`, RetroPie: `zt19hfnt.rom`
 
 ### Entex/Adventure Vision
 
@@ -6645,6 +6636,7 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `8e98b0c8e5c96c191a8b2a9d29d0454b`
   - CRC32: `1690ba5c`
   - Also known as: `squirreljme-0.3.0-fast.jar`, `squirreljme-0.3.0-slow-test.jar`, `squirreljme-0.3.0-slow.jar`, `squirreljme-0.3.0.jar`, `squirreljme-fast.jar`, `squirreljme-slow-test.jar`, `squirreljme-slow.jar`
+  - Platform names: Lakka: `squirreljme-0.3.0-fast.jar`, Lakka: `squirreljme-0.3.0-slow-test.jar`, Lakka: `squirreljme-0.3.0-slow.jar`, Lakka: `squirreljme-0.3.0.jar`, Lakka: `squirreljme-fast.jar`, Lakka: `squirreljme-slow-test.jar`, Lakka: `squirreljme-slow.jar`, RetroArch: `squirreljme-0.3.0-fast.jar`, RetroArch: `squirreljme-0.3.0-slow-test.jar`, RetroArch: `squirreljme-0.3.0-slow.jar`, RetroArch: `squirreljme-0.3.0.jar`, RetroArch: `squirreljme-fast.jar`, RetroArch: `squirreljme-slow-test.jar`, RetroArch: `squirreljme-slow.jar`, RetroPie: `squirreljme-0.3.0-fast.jar`, RetroPie: `squirreljme-0.3.0-slow-test.jar`, RetroPie: `squirreljme-0.3.0-slow.jar`, RetroPie: `squirreljme-0.3.0.jar`, RetroPie: `squirreljme-fast.jar`, RetroPie: `squirreljme-slow-test.jar`, RetroPie: `squirreljme-slow.jar`
 
 ### Magnavox/Odyssey2
 
@@ -6813,7 +6805,7 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `364a1a579fe5cb8dba54519bcfcdac0d`
   - CRC32: `a317e6b4`
   - Also known as: `MSX.rom`
-  - Platform names: Batocera: `MSX.ROM`, Recalbox: `MSX.rom`, RetroBat: `MSX.ROM`
+  - Platform names: Batocera: `MSX.ROM`, Lakka: `MSX.rom`, Recalbox: `MSX.rom`, RetroArch: `MSX.rom`, RetroBat: `MSX.ROM`, RetroPie: `MSX.rom`
 - **[MSX2.ROM](bios/Microsoft/MSX/MSX2.ROM)** (32,768 bytes)
   - SHA1: `6103b39f1e38d1aa2d84b1c3219c44f1abb5436e`
   - MD5: `ec3a01c91f24fbddcbcab0ad301bc9ef`
@@ -8146,26 +8138,32 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `0a56c142ef40cec50f3ee56a6e42d0029c9e2818`
   - MD5: `d94546e70f17fd899be8df3544ab6cbb`
   - CRC32: `bb038714`
+  - Platform names: Lakka: `2608_BD.WAV`, RetroArch: `2608_BD.WAV`, RetroPie: `2608_BD.WAV`
 - **[2608_hh.wav](bios/NEC/PC-98/2608_hh.wav)** (36,722 bytes)
   - SHA1: `12f676cef249b82480b6f19c454e234b435ca7b6`
   - MD5: `08c54a0c1f774a5538a848a6665a34b4`
   - CRC32: `9898b372`
+  - Platform names: Lakka: `2608_HH.WAV`, RetroArch: `2608_HH.WAV`, RetroPie: `2608_HH.WAV`
 - **[2608_rim.wav](bios/NEC/PC-98/2608_rim.wav)** (5,288 bytes)
   - SHA1: `c65592330c9dd84011151daed52f9aec926b7e56`
   - MD5: `465ea0768b27da404aec45dfc501404b`
   - CRC32: `638864c1`
+  - Platform names: Lakka: `2608_RIM.WAV`, RetroArch: `2608_RIM.WAV`, RetroPie: `2608_RIM.WAV`
 - **[2608_sd.wav](bios/NEC/PC-98/2608_sd.wav)** (15,558 bytes)
   - SHA1: `3c79663ef74c0b0439d13351326eb1c52a657008`
   - MD5: `d71004351c8bbfdad53b18222c061d49`
   - CRC32: `542cc58c`
+  - Platform names: Lakka: `2608_SD.WAV`, RetroArch: `2608_SD.WAV`, RetroPie: `2608_SD.WAV`
 - **[2608_tom.wav](bios/NEC/PC-98/2608_tom.wav)** (23,092 bytes)
   - SHA1: `9513fb4a3f41e75a972a273a5104cbd834c1e2c5`
   - MD5: `96a4ead13f364734f79b0c58af2f0e1f`
   - CRC32: `93c57bba`
+  - Platform names: Lakka: `2608_TOM.WAV`, RetroArch: `2608_TOM.WAV`, RetroPie: `2608_TOM.WAV`
 - **[2608_top.wav](bios/NEC/PC-98/2608_top.wav)** (57,016 bytes)
   - SHA1: `aa4a8f766a86b830687d5083fd3b9db0652f46fc`
   - MD5: `593cff6597ab9380d822b8f824fd2c28`
   - CRC32: `ab73a296`
+  - Platform names: Lakka: `2608_TOP.WAV`, RetroArch: `2608_TOP.WAV`, RetroPie: `2608_TOP.WAV`
 - **[BIOS.ROM](bios/NEC/PC-98/BIOS.ROM)** (98,304 bytes)
   - SHA1: `910fae6763c0cd59b3957b6cde479c72e21f33c1`
   - MD5: `e246140dec5124c5e404869a84caefce`
@@ -8188,6 +8186,7 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `3b31fc68fa7f47b21c1a1cb027b86b9e87afbfff`
   - MD5: `4f984e04a99d56c4cfe36115415d6eb8`
   - CRC32: `a0fc0473`
+  - Platform names: Lakka: `n88.rom`, RetroArch: `n88.rom`, RetroPie: `n88.rom`
 - **[N88EXT0.ROM](bios/NEC/PC-98/N88EXT0.ROM)** (8,192 bytes)
   - SHA1: `d239c26ad7ac5efac6e947b0e9549b1534aa970d`
   - MD5: `d675a2ca186c6efcd6277b835de4c7e5`
@@ -8212,7 +8211,7 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `d81c6d5d7ad1a4bbbd6ae22a01257603`
   - CRC32: `6178bd43`
   - Also known as: `n88knj1.rom`, `quasi88/n88knj1.rom`
-  - Platform names: Recalbox: `n88knj1.rom`
+  - Platform names: Batocera: `pc8001mk2sr.zip`, Lakka: `n88knj1.rom`, Recalbox: `n88knj1.rom`, RetroArch: `n88knj1.rom`, RetroPie: `n88knj1.rom`
 - **[N88KNJ2.ROM](bios/NEC/PC-98/N88KNJ2.ROM)** (131,072 bytes)
   - SHA1: `7e6591cd465cbb35d6d3446c5a83b46d30fafe95`
   - MD5: `41d2e2c0c0edfccf76fa1c3e38bc1cf2`
@@ -8221,11 +8220,12 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `5b922ed9de07d2a729bdf1da7b57c50ddf08809a`
   - MD5: `2ff07b8769367321128e03924af668a0`
   - CRC32: `27e1857d`
+  - Platform names: Lakka: `n88n.rom`, RetroArch: `n88n.rom`, RetroPie: `n88n.rom`
 - **[N88SUB.ROM](bios/NEC/PC-98/N88SUB.ROM)** (2,048 bytes)
   - SHA1: `bb7103a0818850a039c67ff666a31ce49a8d516f`
   - MD5: `793f86784e5608352a5d7f03f03e0858`
   - CRC32: `2158d307`
-  - Platform names: Recalbox: `disk.rom`
+  - Platform names: Lakka: `disk.rom`, Recalbox: `disk.rom`, RetroArch: `disk.rom`, RetroPie: `disk.rom`
 - **[ROM1](bios/NEC/PC-98/ROM1)** (131,072 bytes)
   - SHA1: `e4fc7560b69d062cb2da5b1ffbe11cd1ca03cc37`
   - MD5: `20a0334c447cb069a040ae5be1d938df`
@@ -8258,6 +8258,7 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `78ba9960f135372825ab7244b5e4e73a810002ff`
   - MD5: `38d32748ae49d1815b0614970849fd40`
   - CRC32: `456d9fc7`
+  - Platform names: Lakka: `FONT.ROM`, RetroArch: `FONT.ROM`, RetroPie: `FONT.ROM`
   - **Variants** (1 alternate versions):
     - [font.rom.425a896a](bios/NEC/PC-98/.variants/font.rom.425a896a) (6,144 bytes) - SHA1: `425a896af83386c7bafac59f94211cdbb9cce18d`, MD5: `14bc9e267cf0cb56d22d5c470f582d53`
 - **[font.rom.425a896a](bios/NEC/PC-98/.variants/font.rom.425a896a)** (6,144 bytes)
@@ -8517,8 +8518,8 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `1293d68bf9643bc4f36954c1e80e38f39864528d`
   - MD5: `dbfce9db9deaa2567f6a84fde55f9680`
   - CRC32: `41884e46`
-  - Also known as: `cgb0_boot.bin`, `cgb_agb_boot.bin`
-  - Platform names: Lakka: `cgb_boot.bin`, RetroArch: `cgb_boot.bin`, RetroPie: `cgb_boot.bin`
+  - Also known as: `cgb0_boot.bin`, `cgb_agb_boot.bin`, `cgb_bios.bin`
+  - Platform names: Lakka: `cgb_boot.bin`, Lakka: `cgb_bios.bin`, RetroArch: `cgb_boot.bin`, RetroArch: `cgb_bios.bin`, RetroPie: `cgb_boot.bin`, RetroPie: `cgb_bios.bin`
 
 ### Nintendo/GameCube
 
@@ -8657,7 +8658,7 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `b17148254a5799684c7d783206504926`
   - CRC32: `86573808`
   - Also known as: `IPL.bin`
-  - Platform names: Batocera: `IPL.bin`
+  - Platform names: Batocera: `IPL.bin`, Lakka: `IPL.bin`, RetroArch: `IPL.bin`, RetroPie: `IPL.bin`
 - **[gc-pal-10.bin](bios/Nintendo/GameCube/gc-pal-10.bin)** (2,097,152 bytes)
   - SHA1: `f27c63e5394e2fd1606f70df004c4fc2d6027700`
   - MD5: `0cdda509e2da83c85bfe423dd87346cc`
@@ -8675,7 +8676,7 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `db92574caab77a7ec99d4605fd6f2450`
   - CRC32: `ad1b7f16`
   - Also known as: `IPL.bin`
-  - Platform names: Batocera: `IPL.bin`
+  - Platform names: Batocera: `IPL.bin`, Lakka: `IPL.bin`, RetroArch: `IPL.bin`, RetroPie: `IPL.bin`
 - **[grayscale.glsl](bios/Nintendo/GameCube/Sys/Shaders/Anaglyph/grayscale.glsl)** (251 bytes)
   - SHA1: `efb0a4dec70d7c86f0771184c31e231335453a08`
   - MD5: `f41d6f54225edf96dc6870d800530eb2`
@@ -8807,7 +8808,7 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `8d3d9f294b6e174bc7b1d2fd1c727530`
   - CRC32: `7f933ce2`
   - Also known as: `IPL.n64`, `IPL_JAP.n64`
-  - Platform names: Recalbox: `IPL.n64`, RetroBat: `IPL_JAP.n64`
+  - Platform names: Lakka: `IPL.n64`, Recalbox: `IPL.n64`, RetroArch: `IPL.n64`, RetroBat: `IPL_JAP.n64`, RetroPie: `IPL.n64`
 - **[GLideN64.1e462a6e.OpenGL.keys](bios/Nintendo/Nintendo%2064DD/shaders/GLideN64.1e462a6e.OpenGL.keys)** (464 bytes)
   - SHA1: `b31cca5881bb7fa071ccb5940b1bd7a6e4056e35`
   - MD5: `57eca542eab9ca9303e09d18819feb03`
@@ -8872,13 +8873,13 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `559dae4ea78eb9d67702c56c1d791e81`
   - CRC32: `9f1840d9`
   - Also known as: `dsi_bios7.bin`
-  - Platform names: Batocera: `dsi_bios7.bin`, RetroBat: `dsi_bios7.bin`
+  - Platform names: Batocera: `dsi_bios7.bin`, Lakka: `dsi_bios7.bin`, RetroArch: `dsi_bios7.bin`, RetroBat: `dsi_bios7.bin`, RetroPie: `dsi_bios7.bin`
 - **[biosdsi9.bin](bios/Nintendo/Nintendo%20DS/biosdsi9.bin)** (65,536 bytes)
   - SHA1: `7bf549b8be9e48ab0cdc9b0fdadd49a5131f97eb`
   - MD5: `87b665fce118f76251271c3732532777`
   - CRC32: `3d64d498`
   - Also known as: `dsi_bios9.bin`
-  - Platform names: Batocera: `dsi_bios9.bin`, RetroBat: `dsi_bios9.bin`
+  - Platform names: Batocera: `dsi_bios9.bin`, Lakka: `dsi_bios9.bin`, RetroArch: `dsi_bios9.bin`, RetroBat: `dsi_bios9.bin`, RetroPie: `dsi_bios9.bin`
 - **[choose-your-dsi-sd-images-size.zip](bios/Nintendo/Nintendo%20DS/choose-your-dsi-sd-images-size.zip)** (3,518,551 bytes)
   - SHA1: `f1ad917e0affaeb8d2114c7ecd02b9f938c3cbd9`
   - MD5: `bfd8292fbf0a251647a23c5cb310a97a`
@@ -8891,10 +8892,6 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `d2a5af338f09c5cbdd5d7628db5b9c075c69b616`
   - MD5: `8daa89fd280b3e5ec79fbab73ad6684e`
   - CRC32: `df558b58`
-- **[dsi_nand.bin](bios/Nintendo/Nintendo%20DS/dsi_nand.bin)** (251,658,304 bytes)
-  - SHA1: `b48f44194fe918aaaec5298861479512b581d661`
-  - MD5: `dfafb1908da8f527df7a372e649b50be`
-  - CRC32: `416bf51a`
 - **[dsi_sd_card.bin](bios/Nintendo/Nintendo%20DS/dsi_sd_card.bin)** (1,048,576 bytes)
   - SHA1: `3b71f43ff30f4b15b5cd85dd9e95ebc7e84eb5a3`
   - MD5: `b6d81b360a5672d80c27430f39153e2c`
@@ -9047,25 +9044,25 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `d574d4f9c12f305074798f54c091a8b4`
   - CRC32: `ec8a83b9`
   - Also known as: `sgb1.boot.rom`, `sgb_bios.bin`
-  - Platform names: Batocera: `sgb_bios.bin`, Batocera: `sgb_boot.bin`, Lakka: `sgb1.boot.rom`, Lakka: `sgb_bios.bin`, Recalbox: `sgb_bios.bin`, RetroArch: `sgb1.boot.rom`, RetroArch: `sgb_bios.bin`, RetroBat: `sgb_boot.bin`, RetroPie: `sgb1.boot.rom`, RetroPie: `sgb_bios.bin`
+  - Platform names: Batocera: `sgb_bios.bin`, Batocera: `sgb_boot.bin`, Lakka: `sgb_bios.bin`, Lakka: `sgb1.boot.rom`, Lakka: `sgb_boot.bin`, Recalbox: `sgb_bios.bin`, RetroArch: `sgb_bios.bin`, RetroArch: `sgb1.boot.rom`, RetroArch: `sgb_boot.bin`, RetroBat: `sgb_boot.bin`, RetroPie: `sgb_bios.bin`, RetroPie: `sgb1.boot.rom`, RetroPie: `sgb_boot.bin`
 - **[sgb1.program.rom](bios/Nintendo/Super%20Game%20Boy/sgb1.program.rom)** (262,144 bytes)
   - SHA1: `973e10840db683cf3faf61bd443090786b3a9f04`
   - MD5: `b15ddb15721c657d82c5bab6db982ee9`
   - CRC32: `8a4a174f`
-  - Also known as: `SGB1.sfc`, `SGB1.sfc/program.rom`
-  - Platform names: Batocera: `SGB1.sfc`, Lakka: `SGB1.sfc`, Recalbox: `SGB1.sfc`, RetroArch: `SGB1.sfc`, RetroBat: `SGB1.sfc`, RetroPie: `SGB1.sfc`
+  - Also known as: `SGB1.sfc`, `SGB1.sfc/program.rom`, `program.rom`
+  - Platform names: Batocera: `SGB1.sfc`, Lakka: `SGB1.sfc`, Lakka: `program.rom`, Recalbox: `SGB1.sfc`, RetroArch: `SGB1.sfc`, RetroArch: `program.rom`, RetroBat: `SGB1.sfc`, RetroPie: `SGB1.sfc`, RetroPie: `program.rom`
 - **[sgb2.boot.rom](bios/Nintendo/Super%20Game%20Boy/sgb2.boot.rom)** (256 bytes)
   - SHA1: `93407ea10d2f30ab96a314d8eca44fe160aea734`
   - MD5: `e0430bca9925fb9882148fd2dc2418c1`
   - CRC32: `53d0dd63`
   - Also known as: `sgb2_bios.bin`
-  - Platform names: Batocera: `sgb2_boot.bin`, Lakka: `sgb2_bios.bin`, RetroArch: `sgb2_bios.bin`, RetroBat: `sgb2_boot.bin`, RetroPie: `sgb2_bios.bin`
+  - Platform names: Batocera: `sgb2_boot.bin`, Lakka: `sgb2_bios.bin`, Lakka: `sgb2_boot.bin`, RetroArch: `sgb2_bios.bin`, RetroArch: `sgb2_boot.bin`, RetroBat: `sgb2_boot.bin`, RetroPie: `sgb2_bios.bin`, RetroPie: `sgb2_boot.bin`
 - **[sgb2.program.rom](bios/Nintendo/Super%20Game%20Boy/sgb2.program.rom)** (524,288 bytes)
   - SHA1: `e5b2922ca137051059e4269b236d07a22c07bc84`
   - MD5: `8ecd73eb4edf7ed7e81aef1be80031d5`
   - CRC32: `cb176e45`
-  - Also known as: `SGB2.sfc`, `SGB2.sfc/program.rom`
-  - Platform names: Batocera: `SGB2.sfc`, Lakka: `SGB2.sfc`, Recalbox: `SGB2.sfc`, RetroArch: `SGB2.sfc`, RetroBat: `SGB2.sfc`, RetroPie: `SGB2.sfc`
+  - Also known as: `SGB2.sfc`, `SGB2.sfc/program.rom`, `program.rom`
+  - Platform names: Batocera: `SGB2.sfc`, Lakka: `SGB2.sfc`, Lakka: `program.rom`, Recalbox: `SGB2.sfc`, RetroArch: `SGB2.sfc`, RetroArch: `program.rom`, RetroBat: `SGB2.sfc`, RetroPie: `SGB2.sfc`, RetroPie: `program.rom`
 - **[sgb2_boot.bin](bios/Nintendo/Super%20Game%20Boy/sgb2_boot.bin)** (256 bytes)
   - SHA1: `f282b3aaf98f8423dab7d77f1aa0192be630f2fb`
   - MD5: `6d507dcf3b61ce45a5717421cdd0ae95`
@@ -9166,64 +9163,6 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `9a432244d9ee4a49e8ddcde64af94e05`
   - CRC32: `aa727c5d`
 
-### Other/Batocera42
-
-- **[_info.txt](bios/Other/Batocera42/_info.txt)** (111 bytes)
-  - SHA1: `85acdc4646039d919c6125d715109685865376ab`
-  - MD5: `3ec5ebb9a9d65cccedb73d5d326194eb`
-  - CRC32: `4860e4b4`
-- **[dsi_nand.bin](bios/Other/Batocera42/dsi_nand.bin)** (251,658,304 bytes)
-  - SHA1: `2b972cec368e83a2699e6ab38165638b1bc1302c`
-  - MD5: `d71edf897ddd06bf335feeb68edeb272`
-  - CRC32: `8b79a73c`
-- **[mac755.chd](bios/Other/Batocera42/mac755.chd)** (23,360,456 bytes)
-  - SHA1: `817fbb2bbce56bf8e473ee2525ca34bcdeaddb90`
-  - MD5: `58d73d87e189ddc68ee9c64440ab1a05`
-  - CRC32: `69a1983e`
-- **[prod.keys](bios/Other/Batocera42/prod.keys)** (16,025 bytes)
-  - SHA1: `c146b651696d25287241f4bab18226e488bc45b3`
-  - MD5: `31fda6c3678507b12631dfd01b0415ef`
-  - CRC32: `a65c13ca`
-- **[title.keys](bios/Other/Batocera42/title.keys)** (1,224 bytes)
-  - SHA1: `bfee8e708dc4c8f27bfe51a12d57caaa0b7f74de`
-  - MD5: `f65367650f88124362922994b78ede77`
-  - CRC32: `77cacffb`
-
-### Other/RetroBat
-
-- **[SYM.ROM](bios/Other/RetroBat/data/roms/NEM-4/SYM.ROM)** (18,612,224 bytes)
-  - SHA1: `34e5be43effe08435b4535b68b45bb9e61d384e9`
-  - MD5: `64a95a4a884cf4cc15a566b856603193`
-  - CRC32: `343a0710`
-- **[auth.db](bios/Other/RetroBat/auth.db)** (3,072 bytes)
-  - SHA1: `0c00e73da3510e5ce70961b81afba2b9bed3f3a5`
-  - MD5: `30cb94dec61c321666d8a1a8f3da31b2`
-  - CRC32: `a98b3f72`
-- **[craft.db](bios/Other/RetroBat/craft.db)** (13,312 bytes)
-  - SHA1: `f6ae60a6838fd6bb9eedfe1c5f527188bf15755d`
-  - MD5: `3af30a0dba46bebe6928d0a2f3cf12b2`
-  - CRC32: `52e2d741`
-- **[data.zip](bios/Other/RetroBat/data.zip)** (1,457,440 bytes)
-  - SHA1: `ecfc092fe6371dbf38e238a8ba5f90785b5db52d`
-  - MD5: `a471e64e9f69afbe59c10cc94ed1b184`
-  - CRC32: `74b76447`
-- **[mctv.bin](bios/Other/RetroBat/mctv.bin)** (27,912 bytes)
-  - SHA1: `2b9cc854556452514169be67996324a39d3dd43c`
-  - MD5: `612b70f88d14e168e2d713ce3ba87ddf`
-  - CRC32: `762c786d`
-- **[pegasus.zip](bios/Other/RetroBat/pegasus.zip)** (27,305 bytes)
-  - SHA1: `fc10ef402bcac78c70e1cff57d51613fa12202f9`
-  - MD5: `fee37d8140e4fab48aac4fdab2847f7d`
-  - CRC32: `3e52d56e`
-- **[umc6650.zip](bios/Other/RetroBat/umc6650.zip)** (160 bytes)
-  - SHA1: `46c49d56e97c8ca8bbc4f30e88678653eb99301a`
-  - MD5: `da6cebe6b22a91a34a67074adbbec3a3`
-  - CRC32: `8a30af63`
-- **[vg5k.zip](bios/Other/RetroBat/vg5k.zip)** (39,074 bytes)
-  - SHA1: `85452207c2fd87aa3e9d7f47874dc91d107ac556`
-  - MD5: `5ece9a94220331305f849538c1e255d7`
-  - CRC32: `24c3aae8`
-
 ### Palm/Palm
 
 - **[bootloader-dbvz.rom](bios/Palm/Palm/bootloader-dbvz.rom)** (512 bytes)
@@ -9277,6 +9216,7 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `9492247203b71c12d88fad0a5437376941c7870a`
   - MD5: `97aa5f47030cd9fdb679d4fafbb0e332`
   - CRC32: `4eab5eda`
+  - Platform names: Lakka: `cdimono2.zip`, RetroArch: `cdimono2.zip`, RetroPie: `cdimono2.zip`
 
 ### Philips/Videopac+
 
@@ -9840,11 +9780,12 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `d3395e9aeb5b8bbba7654dd471bcd8af228ee69a`
   - MD5: `eeeea1cd29c6e0e8b094790ae969bfa7`
   - CRC32: `e70011d3`
-  - Platform names: Batocera: `IPLROM.X1`, Recalbox: `IPLROM.X1`, RetroBat: `IPLROM.X1`
+  - Platform names: Batocera: `IPLROM.X1`, Lakka: `IPLROM.X1`, Recalbox: `IPLROM.X1`, RetroArch: `IPLROM.X1`, RetroBat: `IPLROM.X1`, RetroPie: `IPLROM.X1`
 - **[iplrom.x1t](bios/Sharp/X1/iplrom.x1t)** (2,048 bytes)
   - SHA1: `1c1a0d8c9f4c446ccd7470516b215ddca5052fb2`
   - MD5: `851e4a5936f17d13f8c39a980cf00d77`
   - CRC32: `e3995a57`
+  - Platform names: Lakka: `IPLROM.X1T`, RetroArch: `IPLROM.X1T`, RetroPie: `IPLROM.X1T`
 
 ### Sharp/X68000
 
@@ -9936,7 +9877,7 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `4c42a2f075212361c3117015b107ff68`
   - CRC32: `ddee531f`
   - Also known as: `zx48.rom`
-  - Platform names: Batocera: `zx48.rom`, Lakka: `zx48.rom`, RetroArch: `zx48.rom`, RetroPie: `zx48.rom`
+  - Platform names: Lakka: `zx48.rom`, RetroArch: `zx48.rom`, RetroPie: `zx48.rom`
 - **[Complex_4627.bin](bios/Sinclair/ZX%20Spectrum/Complex_4627.bin)** (1,048,576 bytes)
   - SHA1: `3944392c954cfb176d4210544e88353b3c5d36b1`
   - MD5: `39cee882148a87f93cb440b99dde3ceb`
@@ -10525,13 +10466,6 @@ These are large asset packs required by specific cores. They are included in the
   - MD5: `44552702b05697a14ccbe2ca22ee7139`
   - CRC32: `2c3bcd32`
 
-### Sony/PlayStation 3
-
-- **[PS3UPDAT.PUP](bios/Sony/PlayStation%203/PS3UPDAT.PUP)** (206,126,236 bytes)
-  - SHA1: `093f8698b54b78dcb701de2043f82639de51d63b`
-  - MD5: `05fe32f5dc8c78acbcd84d36ee7fdc5b`
-  - CRC32: `24bdb2db`
-
 ### Sony/PlayStation Portable
 
 - **[4xhqglsl.fsh](bios/Sony/PlayStation%20Portable/shaders/4xhqglsl.fsh)** (2,199 bytes)
@@ -10931,16 +10865,6 @@ These are large asset packs required by specific cores. They are included in the
   - CRC32: `c0c3a1fe`
   - **Variants** (1 alternate versions):
     - [PSP2UPDAT.PUP](bios/Sony/PlayStation%20Vita/.variants/PSP2UPDAT.PUP) (56,768,512 bytes) - SHA1: `3ae832c9800fcaa007eccfc48f24242967c111f8`, MD5: `8b5f60b56c3da8365b973dba570c53a5`
-- **[PSP2UPDAT.PUP](bios/Sony/PlayStation%20Vita/PSP2UPDAT.PUP)** (56,778,752 bytes)
-  - SHA1: `ed3a4cb264fff283209f10ae58c96c6090fed187`
-  - MD5: `59dcf059d3328fb67be7e51f8aa33418`
-  - CRC32: `082ecf86`
-  - **Variants** (1 alternate versions):
-    - [PSP2UPDAT.PUP](bios/Sony/PlayStation%20Vita/.variants/PSP2UPDAT.PUP) (56,768,512 bytes) - SHA1: `3ae832c9800fcaa007eccfc48f24242967c111f8`, MD5: `8b5f60b56c3da8365b973dba570c53a5`
-- **[PSVUPDAT.PUP](bios/Sony/PlayStation%20Vita/PSVUPDAT.PUP)** (133,834,240 bytes)
-  - SHA1: `cc72dfcc964577cc29112ef368c28f55277c237c`
-  - MD5: `f2c7b12fe85496ec88a0391b514d6e3b`
-  - CRC32: `39075d41`
 
 ### Tandy/CoCo
 
@@ -10952,6 +10876,8 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `c2166b91e6396a311f486832012aa43e0d2b19f8`
   - MD5: `78af465c2f31cf4e05dec1efda77da01`
   - CRC32: `f876abe9`
+  - Also known as: `alice.rom`
+  - Platform names: Batocera: `alice.zip`, Batocera: `alice.rom`
 - **[bas10.rom](bios/Tandy/CoCo/bas10.rom)** (8,192 bytes)
   - SHA1: `1f08455cd48ce6a06132aea15c4778f264e19539`
   - MD5: `a74f3d95b395dad7cdca19d560eeea74`
@@ -11047,6 +10973,7 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `4afff2b4c120334481aab7b02c3552bf76f1bc43`
   - MD5: `f29e94ff36577ffb6a787959e45bfe85`
   - CRC32: `11fda97e`
+  - Platform names: Batocera: `mc10.zip`
 - **[mx1600bas.rom](bios/Tandy/CoCo/mx1600bas.rom)** (8,192 bytes)
   - SHA1: `70a464edf3a654ed4ffe687e6dee4f0d2acc758b`
   - MD5: `88d1504e93366f498105a846cdbf7fb7`
@@ -11207,6 +11134,8 @@ These are large asset packs required by specific cores. They are included in the
   - SHA1: `abf119cf947ea32defd08b29a8a25d75f6bd4987`
   - MD5: `5ce95a26ceed5bec73995d83568da9cf`
   - CRC32: `05e1c3a8`
+  - Also known as: `tvc64.zip`
+  - Platform names: Batocera: `tvc64.zip`
 - **[tvc22_sys.rom](bios/Videoton/TVC/tvc22_sys.rom)** (16,384 bytes)
   - SHA1: `f2572ee83d09fc08f4de4a62f101c8bb301a9505`
   - MD5: `8c54285f541930cde766069942bad0f2`
@@ -11280,4 +11209,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for guidelines on submitting BIOS files.
 
 This repository provides BIOS files for personal backup and archival purposes.
 
-*Auto-generated on 2026-03-17T10:46:34Z*
+*Auto-generated on 2026-06-29T12:11:48Z*
